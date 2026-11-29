@@ -16,7 +16,8 @@ Feel free to explore this repository and follow along with my journey!
 
 
 
-# Tool 1 : resilient e-commerce order processor with exception handling and batch analytics
+# Tool 1 : resilient e-commerce order processor with exception handling and batch analytics 
+(./001_e_commerce_order_tool.py)
 
 This project was a bit challenging because I first had to understand the task assigned by AI, especially how different functions were supposed to work together and how to integrate them properly.
 
