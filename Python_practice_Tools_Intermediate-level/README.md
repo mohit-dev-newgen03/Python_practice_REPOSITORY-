@@ -3,7 +3,7 @@
 Hey, everyone, this is the README file for all the Tool I'll build in this folder.
 
 
-# 1st Tool :- File approval system according to extension and size.
+### [1st Tool :- File approval system according to extension and size.](001_file_approval_system.py)
 
 I didn't have to put in much effort to build this tool. I was able to create it quite easily using some of my previous practice, along with a few built-in functions and string methods.
 
@@ -12,7 +12,7 @@ My main goal was to practise what I had learned in the previous lectures, so I u
 These are all just basic fundamentals, and I used them to create this small tool while practising what I had learned.
 
 
-# 2 Tool :- Taxi charges calculator
+### [2 Tool :- Taxi charges calculator](002_taxi_charges_calculator.py)
 
 Before building this small taxi fare calculator, I had created a similar tool for calculating e-commerce purchase bills. However, in that project, I used `return` statements almost everywhere, which made the code look quite messy and cluttered. So, I decided not to include that project here.
 
@@ -29,7 +29,7 @@ This tool calculates taxi fares in USD. It includes:
 - Discounts on every 5th ride (5th, 10th, 15th, and so on).
 
 
-# 3rd Tool :- Shoping cart calculator using list
+### [3rd Tool :- Shoping cart calculator using list](003_shoppingcart_calculator.py)
 
 I built this tool to calculate the total of a shopping cart. It takes a list of item prices from the user as input, removes invalid prices such as negative and zero values, and then calculates the total cost along with the number of valid items added to the cart.
 
@@ -50,7 +50,7 @@ As I learn more functions like `map()` and other built-in methods, I'll try to i
 **Also, this is my first task involving Python lists, so it was a good learning experience for me!**
 
 
-# 4th Tool :- Expense tracker (total, hgihest, and average expenses)
+### [4th Tool :- Expense tracker (total, hgihest, and average expenses)](004_expense_tracker.py)
 
 This tool took me a little more time to build. I created an Expense Tracker that takes expenses from the user one by one and stops when the user types `done`.
 
@@ -67,7 +67,7 @@ So, I used `max()` and finally managed to complete the tool!
 It was another good learning experience, and I'm gradually getting more comfortable with Python lists, loops, conditionals, and built-in functions.
 
 
-# Tool 5 : Printig user's favourite singers top 3 song and there tracks 
+### [Tool 5 : Printig user's favourite singers top 3 song and there tracks](005_singers_top3_songs.py)
 
 In this code that I wrote, titled “Tool 5: Printing the user's favourite singers' top 3 songs and their tracks,” I spent the most time today, 25/11/2026.
 
@@ -76,7 +76,7 @@ The reason was that I searched a lot of things to complete it, and I used things
 In this, I saw bugs multiple times and solved them. Once it started returning None, but I saw that the reason was that I hadn’t used return in the function at all. Then once, the same loop kept returning the same name and album again and again—the output kept coming repeatedly—but the reason was that I had initialized the dict outside the loop. But then, in the end, I fixed everything slowly, and finally I fixed it, and I got the output I wanted.
 
 
-# Tool 6 : Currency converter against USD
+### [Tool 6 : Currency converter against USD](006_currency_converter.py)
 
 In this tool, I made a currency converter. In this, I also kept edge cases in mind. Although this is my learning phase, 
 so AI is helping me fully in this, but I keep getting to learn new things, 
