@@ -3,3 +3,15 @@
 Hello everyone, in this folder I've stored every files and programs that uses a another file to test there codes through pytest,
 so as you read this folder's readme, You'll find some links of that codebases and testing files.
 
+
+# Tool 1 : Discount calculator
+
+This is my first tool inside the `pytest` folder. It calculates a discount by taking the price and discount percentage as input from the user.
+
+The discount must be between 0 and 100. It cannot exceed 100. If it does, the code raises an error. In the normal Python file, we handle this error using a `try-except` block and show the user a warning message without letting the program crash.
+
+We also validate the price to make sure it is neither negative nor zero. If the user enters an invalid price, the code raises a `ValueError`. Any `ValueError` caused by invalid user input is handled inside the `try-except` block in the main file.
+
+However, in the `pytest` file, we catch the `ValueError` directly using pytest so that we can test whether the expected error is raised or not. In the main file, we handle it using `try-except`, while in the test file, we test it directly.
+
+After writing the tests, I tested the code using different functions and separate test sections. I also covered different edge cases to make sure the tool works correctly under different conditions.
