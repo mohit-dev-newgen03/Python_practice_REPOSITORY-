@@ -5,6 +5,8 @@ so as you read this folder's readme, You'll find some links of that codebases an
 
 
 # Tool 1 : Discount calculator
+### [here's the Discount calculator](discount_calculator.py)
+#### [here's the test file of it](test_discount_calculator.py)
 
 This is my first tool inside the `pytest` folder. It calculates a discount by taking the price and discount percentage as input from the user.
 
