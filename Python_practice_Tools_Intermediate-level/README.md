@@ -85,3 +85,18 @@ avoiding too much deep and nested use, and along with that staying safe from err
 and thinking of as many edge cases as possible and handling them well in advance, and informing the user about them. 
 
 In making this tool too, I learned this same thing, and it was just a small usable tool that calculates the total amount of any currency anywhere in exchange for USD by taking USD input from you.
+
+
+### [7 Tool : Indian Phone no. processing system](007_phn_no_processing.py)
+
+In this Python code, I created a number processing unit that takes a phone number as input from the user. The phone number is received as a string, and we process it to extract only the digits.
+
+If the user enters text instead of a phone number, adds hyphens, or uses any other special characters, the code removes all of them and keeps only the digits. These digits are then stored in a string called `digits_only`.
+
+Next, we check its length. If the length is neither 10 nor 12 digits, the function automatically returns `None`. The result is then checked using an `if-else` condition. If it is `None`, the user is asked to provide a valid Indian mobile number.
+
+If the length is 12, we use `startswith()` to check whether the number begins with `91`. If both conditions are true, we remove the starting `91` and extract the last 10 digits using string slicing with `[-10:]`.
+
+After that, we check whether the number starts with one of the valid first digits: 6, 7, 8, or 9. We also make sure that all the digits belong to the allowed range.
+
+This was my first time using `startswith()` and string slicing together. I also worked with two separate conditions: one for 12-digit numbers and another for 10-digit numbers. If neither condition is satisfied, the function returns `None`.
