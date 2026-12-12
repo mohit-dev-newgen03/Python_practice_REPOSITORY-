@@ -1,0 +1,1 @@
+Hey devs, For the first time, I have to learn to take data from any file and work with it, and in this folder I will do exactly that—here, I will do some work or the other with a CSV file and the data inside it. Within this same folder, and whatever tools there will be and their files, I will save them right here.
