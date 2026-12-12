@@ -1,0 +1,9 @@
+name,department,salary,rating
+Mohit Verma,Backend,80000,4.8
+Rohan Sharma,Frontend,65000,3.9
+Priya Singh,DevOps,90000,4.5
+Aman Gupta,Backend,120000,4.9
+Neha Patel,QA,50000,4.2
+Corrupt Record,Unknown,abc,5.0
+Sneha Roy,Frontend,-40000,4.0
+Karan Kumar,Backend,70000,4.1
